@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport">
+    <title>Instascam - Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="logo">Instascam</h1>
+    <h5>This is just a demo. More coming soon, probably.</h5>
+    <a href="edit-account/edit-account.html">Edit Account</a>
+    <hr>
+    <br><br>
+
+    <div id="home">         
+        <div class="publish">
+            <textarea id="type-scam" placeholder="Make scam here..."></textarea>
+            <button id="make-scam">Publish Scam</button>
+        </div>
+
+        <br>
+
+        <ul id="muro">
+            <!-- Así se verá cada estafa por dentro: -->
+            <li class="scam-card">
+                <strong>@sample_scammer</strong>
+                <p>I sell air</p>
+                <button class="btn-caer">Fall for scam (<span class="contador">0</span>)</button>
+            </li>
+        </ul>
+
+        <br>
+
+        <h4 id="end">Looks like you just
+            reached the end of Instascam!
+        </h4>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

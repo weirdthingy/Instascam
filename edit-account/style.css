@@ -1,0 +1,48 @@
+body {
+    padding: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#logo {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#edit-btn {
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to bottom, orangered, #dd00aa);
+    background-clip: padding-box;
+    height: 30px;
+    width: 120px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    font-size: 15px;
+}
+
+textarea {
+    height: 30px;
+    width: 300px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.account-edit {
+    display: flex;
+  align-items: center; /* Los centra verticalmente uno al lado del otro */
+  gap: 10px; 
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.btn-caer {
+    border: none;
+    border-radius: 3px;
+    background: linear-gradient(to bottom, orangered, #dd00aa);
+    background-clip: padding-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    height: 20px;
+    width: 120px;
+}

@@ -1,0 +1,71 @@
+body {
+    padding: 20px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#logo {
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#make-scam {
+    border: none;
+    border-radius: 5px;
+    background: linear-gradient(to bottom, orangered, #dd00aa);
+    background-clip: padding-box;
+    height: 30px;
+    width: 110px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    font-size: 15px;
+}
+
+#type-scam {
+    height: 30px;
+    width: 300px;
+    resize: none;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.publish {
+    display: flex;
+  align-items: center; /* Los centra verticalmente uno al lado del otro */
+  gap: 10px; 
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+.scam-card {
+    background-color: #f3f4f6; /* Gris claro moderno con buen contraste frente al blanco */
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+
+.btn-caer {
+    border: none;
+    border-radius: 3px;
+    background: linear-gradient(to bottom, orangered, #dd00aa);
+    background-clip: padding-box;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+    height: 20px;
+    width: 120px;
+}
+
+#end {
+    align-items: center;
+}
+
+a {
+  display: inline-block;
+  text-decoration: none;
+  background: #efefef;
+  color: #111111;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 999px;
+}
